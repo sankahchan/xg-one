@@ -52,6 +52,21 @@ pip install -e .[dev]
 uvicorn agent.main:app --reload --port 8100
 ```
 
+## One-command VPS install
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/sankahchan/xg-one/main/scripts/install.sh)
+```
+
+Optional install flags:
+
+```bash
+XG_ONE_INSTALL_DIR=/srv/xg-one \
+XG_ONE_BRANCH=main \
+XG_ONE_START_NODE_STACK=true \
+bash <(curl -fsSL https://raw.githubusercontent.com/sankahchan/xg-one/main/scripts/install.sh)
+```
+
 ## Docker Compose
 
 ```bash
