@@ -13,7 +13,7 @@ COPY apps/admin-web ./apps/admin-web
 COPY packages/ui-kit ./packages/ui-kit
 COPY packages/api-client ./packages/api-client
 
-ARG VITE_API_BASE_URL=http://localhost:8000/api/v1
+ARG VITE_API_BASE_URL=/api/v1
 ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}
 ARG NODE_OPTIONS=--max-old-space-size=768
 ENV NODE_OPTIONS=${NODE_OPTIONS}

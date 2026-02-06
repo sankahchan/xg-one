@@ -1,16 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { CurrentAdmin } from "@xg-one/api-client";
 
-import { allPermissionKeys, type PermissionKey } from "@/app/access";
+import { type PermissionKey } from "@/app/access";
 import { useClient } from "./useClient";
-
-const previewAdmin: CurrentAdmin = {
-  id: "preview-admin",
-  username: "preview-admin",
-  is_active: true,
-  roles: ["owner"],
-  permissions: [...allPermissionKeys],
-};
 
 export function useSession() {
   const [token, setToken] = useState<string | undefined>(() => localStorage.getItem("xg-token") || undefined);
@@ -44,14 +36,6 @@ export function useSession() {
 
     if (!token) {
       setAdmin(null);
-      setAccessLoading(false);
-      return () => {
-        active = false;
-      };
-    }
-
-    if (token === "preview-token") {
-      setAdmin(previewAdmin);
       setAccessLoading(false);
       return () => {
         active = false;
@@ -132,19 +116,12 @@ export function useSession() {
   }
 
   function logout() {
-    if (refreshToken && token && token !== "preview-token") {
+    if (refreshToken && token) {
       void client.logout(refreshToken).catch(() => undefined);
     }
     setToken(undefined);
     setRefreshToken(undefined);
     setAdmin(null);
-  }
-
-  function enterPreviewMode() {
-    setToken("preview-token");
-    setRefreshToken(undefined);
-    setAdmin(previewAdmin);
-    setError(null);
   }
 
   const permissionSet = useMemo(() => new Set(admin?.permissions ?? []), [admin]);
@@ -167,7 +144,6 @@ export function useSession() {
     loading,
     accessLoading,
     error,
-    enterPreviewMode,
     hasPermission,
     hasAnyPermission,
   };

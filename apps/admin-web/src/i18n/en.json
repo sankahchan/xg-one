@@ -19,8 +19,7 @@
     "username": "Username",
     "password": "Password",
     "signIn": "Sign in",
-    "signingIn": "Signing in...",
-    "previewMode": "Preview mode"
+    "signingIn": "Signing in..."
   },
   "nav": {
     "dashboard": "Dashboard",
@@ -63,7 +62,7 @@
     "subtitle": "Quota, expiry, and status control",
     "searchPlaceholder": "Search username",
     "loading": "Loading users...",
-    "previewNotice": "API unavailable, showing local preview data.",
+    "previewNotice": "API unavailable, showing local fallback data.",
     "columns": {
       "username": "Username",
       "status": "Status",
@@ -75,7 +74,7 @@
   "nodes": {
     "title": "Nodes",
     "subtitle": "Runtime health and sync state",
-    "previewNotice": "API unavailable, showing local preview data.",
+    "previewNotice": "API unavailable, showing local fallback data.",
     "metrics": {
       "latency": "Latency",
       "drift": "Drift",
@@ -201,13 +200,13 @@
       "clear": "Clear"
     },
     "notices": {
-      "apiUnavailable": "API unavailable, creation works in preview mode.",
+      "apiUnavailable": "API unavailable, creation works with local fallback data.",
       "nodesUnavailable": "Unable to load nodes, select a node after refresh.",
       "selectTargetNode": "Select a target node.",
       "writeAccessDenied": "You do not have permission to create or update inbounds.",
       "applyAccessDenied": "You do not have permission to apply inbounds.",
       "created": "Inbound created.",
-      "previewAdded": "API unavailable. Added a local preview inbound.",
+      "previewAdded": "API unavailable. Added a local fallback inbound.",
       "applied": "Inbound applied ({{status}}) using {{core}}.",
       "applyFailed": "Apply failed."
     }

@@ -58,6 +58,11 @@ uvicorn agent.main:app --reload --port 8100
 bash <(curl -fsSL https://raw.githubusercontent.com/sankahchan/xg-one/main/scripts/install.sh)
 ```
 
+Installer behavior:
+- Generates a random admin username/password on first install.
+- Reuses the same credentials on re-runs from `${XG_ONE_ENV_FILE:-/opt/xg-one/.install.env}`.
+- Prints the credentials in the install summary.
+
 Optional install flags:
 
 ```bash

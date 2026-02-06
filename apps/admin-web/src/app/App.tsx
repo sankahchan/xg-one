@@ -55,7 +55,6 @@ export default function App() {
         onLogin={session.login}
         loading={session.loading}
         error={session.error}
-        onPreview={session.enterPreviewMode}
       />
     );
   }

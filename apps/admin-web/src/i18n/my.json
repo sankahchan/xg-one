@@ -19,8 +19,7 @@
     "username": "အသုံးပြုသူအမည်",
     "password": "လျှို့ဝှက်နံပါတ်",
     "signIn": "ဝင်မည်",
-    "signingIn": "ဝင်ရောက်နေသည်...",
-    "previewMode": "Preview mode"
+    "signingIn": "ဝင်ရောက်နေသည်..."
   },
   "nav": {
     "dashboard": "ပင်မမြင်ကွင်း",
@@ -63,7 +62,7 @@
     "subtitle": "Quota, expiry နှင့် status ကိုစီမံပါ",
     "searchPlaceholder": "အသုံးပြုသူအမည်ရှာရန်",
     "loading": "အသုံးပြုသူများ တင်နေသည်...",
-    "previewNotice": "API မရနိုင်ပါ။ Local preview data ကို ပြသနေသည်။",
+    "previewNotice": "API မရနိုင်ပါ။ Local fallback data ကို ပြသနေသည်။",
     "columns": {
       "username": "အသုံးပြုသူအမည်",
       "status": "အခြေအနေ",
@@ -75,7 +74,7 @@
   "nodes": {
     "title": "Node များ",
     "subtitle": "Runtime health နှင့် sync state",
-    "previewNotice": "API မရနိုင်ပါ။ Local preview data ကို ပြသနေသည်။",
+    "previewNotice": "API မရနိုင်ပါ။ Local fallback data ကို ပြသနေသည်။",
     "metrics": {
       "latency": "Latency",
       "drift": "Drift",
@@ -201,13 +200,13 @@
       "clear": "Clear"
     },
     "notices": {
-      "apiUnavailable": "API မရနိုင်ပါ။ Preview mode ဖြင့် creation ကို ဆက်လက်သုံးနိုင်သည်။",
+      "apiUnavailable": "API မရနိုင်ပါ။ Local fallback data ဖြင့် creation ကို ဆက်လက်သုံးနိုင်သည်။",
       "nodesUnavailable": "Node list မရနိုင်ပါ။ Refresh ပြီး ပြန်ရွေးပါ။",
       "selectTargetNode": "Target node ကို ရွေးပါ။",
       "writeAccessDenied": "Inbound ဖန်တီး/ပြင်ဆင်ရန် ခွင့်ပြုချက်မရှိပါ။",
       "applyAccessDenied": "Inbound apply ပြုလုပ်ရန် ခွင့်ပြုချက်မရှိပါ။",
       "created": "Inbound ဖန်တီးပြီးပါပြီ။",
-      "previewAdded": "API မရနိုင်ပါ။ Local preview inbound ထည့်ပြီးပါပြီ။",
+      "previewAdded": "API မရနိုင်ပါ။ Local fallback inbound ထည့်ပြီးပါပြီ။",
       "applied": "Inbound apply ပြီးပါပြီ ({{status}}) / {{core}}.",
       "applyFailed": "Apply မအောင်မြင်ပါ။"
     }

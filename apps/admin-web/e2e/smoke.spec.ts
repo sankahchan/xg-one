@@ -61,6 +61,29 @@ const subscriptions = [
 ];
 
 const useMockApi = process.env.E2E_MOCK_API !== "false";
+const fullPermissions = [
+  "users:read",
+  "users:write",
+  "nodes:read",
+  "nodes:write",
+  "nodes:sync",
+  "nodes:trust:rotate",
+  "inbounds:read",
+  "inbounds:write",
+  "inbounds:apply",
+  "profiles:read",
+  "profiles:write",
+  "subscriptions:read",
+  "subscriptions:write",
+  "imports:preview",
+  "imports:apply",
+  "usage:read",
+  "audit:read",
+  "backup:read",
+  "backup:write",
+  "rbac:read",
+  "rbac:write",
+];
 
 function jsonHeaders() {
   return { "content-type": "application/json" };
@@ -76,6 +99,48 @@ test.beforeEach(async ({ page }) => {
     const path = url.pathname.replace("/api/v1", "");
     const method = request.method();
 
+    if (method === "POST" && path === "/auth/login") {
+      await route.fulfill({
+        status: 200,
+        headers: jsonHeaders(),
+        body: JSON.stringify({
+          access_token: "e2e-access-token",
+          refresh_token: "e2e-refresh-token",
+          token_type: "bearer",
+        }),
+      });
+      return;
+    }
+    if (method === "GET" && path === "/auth/me") {
+      await route.fulfill({
+        status: 200,
+        headers: jsonHeaders(),
+        body: JSON.stringify({
+          id: "a-1",
+          username: "xgadmin",
+          is_active: true,
+          roles: ["owner"],
+          permissions: fullPermissions,
+        }),
+      });
+      return;
+    }
+    if (method === "POST" && path === "/auth/logout") {
+      await route.fulfill({ status: 200, headers: jsonHeaders(), body: JSON.stringify({ message: "ok" }) });
+      return;
+    }
+    if (method === "POST" && path === "/auth/refresh") {
+      await route.fulfill({
+        status: 200,
+        headers: jsonHeaders(),
+        body: JSON.stringify({
+          access_token: "e2e-access-token-next",
+          refresh_token: "e2e-refresh-token-next",
+          token_type: "bearer",
+        }),
+      });
+      return;
+    }
     if (method === "GET" && path === "/users") {
       await route.fulfill({ status: 200, headers: jsonHeaders(), body: JSON.stringify({ total: users.length, items: users }) });
       return;
@@ -193,7 +258,7 @@ test.beforeEach(async ({ page }) => {
         status: 200,
         headers: jsonHeaders(),
         body: JSON.stringify([
-          { id: "a-1", username: "preview-admin", is_active: true, roles: [{ id: "role-owner", name: "owner" }] },
+          { id: "a-1", username: "xgadmin", is_active: true, roles: [{ id: "role-owner", name: "owner" }] },
         ]),
       });
       return;
@@ -348,14 +413,16 @@ test.beforeEach(async ({ page }) => {
   });
 });
 
-async function enterPreviewMode(page: Page) {
+async function signIn(page: Page) {
   await page.goto("/");
-  await page.getByRole("button", { name: "Preview mode" }).click();
+  await page.getByLabel("Username").fill("xgadmin");
+  await page.getByLabel("Password").fill("xgadmin-pass");
+  await page.getByRole("button", { name: "Sign in" }).click();
   await expect(page.getByText("Secure operations cockpit")).toBeVisible();
 }
 
 test("navigation links are clickable across all core screens", async ({ page }) => {
-  await enterPreviewMode(page);
+  await signIn(page);
 
   await page.getByRole("link", { name: "Users" }).first().click();
   await expect(page).toHaveURL(/\/users$/);
@@ -379,7 +446,7 @@ test("navigation links are clickable across all core screens", async ({ page }) 
 });
 
 test("settings importer and backup flows are clickable end-to-end", async ({ page }) => {
-  await enterPreviewMode(page);
+  await signIn(page);
 
   await page.getByRole("link", { name: "Settings" }).first().click();
 

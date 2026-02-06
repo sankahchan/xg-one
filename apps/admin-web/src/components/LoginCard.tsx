@@ -6,16 +6,14 @@ export function LoginCard({
   onLogin,
   loading,
   error,
-  onPreview,
 }: {
   onLogin: (username: string, password: string) => Promise<boolean>;
   loading: boolean;
   error: string | null;
-  onPreview: () => void;
 }) {
   const { t } = useTranslation();
-  const [username, setUsername] = useState("admin");
-  const [password, setPassword] = useState("admin123");
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
 
   async function submit(event: FormEvent) {
     event.preventDefault();
@@ -44,7 +42,6 @@ export function LoginCard({
           {error ? <p className="error-text">{error}</p> : null}
           <div className="action-row">
             <Button type="submit">{loading ? t("login.signingIn") : t("login.signIn")}</Button>
-            <Button type="button" tone="ghost" onClick={onPreview}>{t("login.previewMode")}</Button>
           </div>
         </form>
       </Card>
