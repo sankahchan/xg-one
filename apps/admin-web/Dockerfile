@@ -15,8 +15,10 @@ COPY packages/api-client ./packages/api-client
 
 ARG VITE_API_BASE_URL=http://localhost:8000/api/v1
 ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}
+ARG NODE_OPTIONS=--max-old-space-size=768
+ENV NODE_OPTIONS=${NODE_OPTIONS}
 
-RUN npm run build --workspace @xg-one/admin-web
+RUN npm run build:docker --workspace @xg-one/admin-web
 
 FROM nginx:1.27-alpine AS runtime
 
