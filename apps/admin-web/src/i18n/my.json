@@ -1,0 +1,526 @@
+{
+  "brand": "XG-One",
+  "tagline": "Protocol အများအပြားအတွက် စီမံခန့်ခွဲမှု panel",
+  "app": {
+    "loadingPage": "စာမျက်နှာတင်နေသည်...",
+    "loadingAccess": "Access policy ကို တင်နေသည်...",
+    "toolbar": {
+      "secureOps": "လုံခြုံသော လုပ်ဆောင်မှု cockpit",
+      "themeMode": "Theme: {{mode}}",
+      "logout": "ထွက်မည်"
+    },
+    "shell": {
+      "secureChannelActive": "လုံခြုံသော ချန်နယ် ချိတ်ဆက်ထားသည်"
+    }
+  },
+  "login": {
+    "title": "XG-One Access",
+    "subtitle": "Protocol အများအပြားရှိ node နှင့် user များကို စီမံရန် ဝင်ရောက်ပါ။",
+    "username": "အသုံးပြုသူအမည်",
+    "password": "လျှို့ဝှက်နံပါတ်",
+    "signIn": "ဝင်မည်",
+    "signingIn": "ဝင်ရောက်နေသည်...",
+    "previewMode": "Preview mode"
+  },
+  "nav": {
+    "dashboard": "ပင်မမြင်ကွင်း",
+    "users": "အသုံးပြုသူများ",
+    "nodes": "Node များ",
+    "inbounds": "Inbound များ",
+    "subscriptions": "Subscription များ",
+    "settings": "ဆက်တင်များ"
+  },
+  "dashboard": {
+    "title": "လုပ်ဆောင်မှု cockpit",
+    "subtitle": "Node health, usage နှင့် drift ကိုတစ်နေရာတည်းမှာကြည့်ရှုပါ",
+    "kpis": {
+      "activeUsers": "Active user များ",
+      "onlineNodes": "Online node များ",
+      "applySuccess": "Apply အောင်မြင်မှု",
+      "usageThroughput": "Usage throughput",
+      "last24h": "နောက်ဆုံး 24h",
+      "today": "ယနေ့"
+    },
+    "charts": {
+      "usageTrend": "Usage trend",
+      "dailyAggregate": "နေ့စဉ် စုစုပေါင်း GB"
+    },
+    "events": {
+      "title": "လတ်တလောဖြစ်ရပ်များ",
+      "subtitle": "Audit + automation feed",
+      "inboundApply": "Inbound apply",
+      "tokenRotated": "Token ပြောင်းပြီး",
+      "driftDetected": "Drift တွေ့ရှိ",
+      "nodeRecovered": "Node ပြန်လည်ကောင်းမွန်",
+      "time2m": "2m အကြာ",
+      "time7m": "7m အကြာ",
+      "time12m": "12m အကြာ",
+      "time22m": "22m အကြာ"
+    }
+  },
+  "users": {
+    "title": "အသုံးပြုသူများ",
+    "subtitle": "Quota, expiry နှင့် status ကိုစီမံပါ",
+    "searchPlaceholder": "အသုံးပြုသူအမည်ရှာရန်",
+    "loading": "အသုံးပြုသူများ တင်နေသည်...",
+    "previewNotice": "API မရနိုင်ပါ။ Local preview data ကို ပြသနေသည်။",
+    "columns": {
+      "username": "အသုံးပြုသူအမည်",
+      "status": "အခြေအနေ",
+      "quota": "Quota",
+      "used": "အသုံးပြုပြီး",
+      "tags": "Tag များ"
+    }
+  },
+  "nodes": {
+    "title": "Node များ",
+    "subtitle": "Runtime health နှင့် sync state",
+    "previewNotice": "API မရနိုင်ပါ။ Local preview data ကို ပြသနေသည်။",
+    "metrics": {
+      "latency": "Latency",
+      "drift": "Drift",
+      "apply": "Apply"
+    }
+  },
+  "inbounds": {
+    "title": "Inbound များ",
+    "subtitle": "Protocol port နှင့် transport config",
+    "wizard": {
+      "title": "Creation wizard",
+      "subtitle": "Protocol နှင့် conflict-safe port setup"
+    },
+    "list": {
+      "title": "Inbound list",
+      "subtitle": "Conflict detection ready"
+    },
+    "sections": {
+      "general": "အထွေထွေ",
+      "client": "Client",
+      "transport": "Transmission",
+      "security": "လုံခြုံရေး",
+      "sniffing": "Sniffing"
+    },
+    "fields": {
+      "enabled": "ဖွင့်ထားသည်",
+      "node": "Node",
+      "name": "အမည်",
+      "remark": "မှတ်ချက်",
+      "protocol": "Protocol",
+      "listenIp": "Listen IP",
+      "port": "Port",
+      "totalTraffic": "စုစုပေါင်း traffic (GB)",
+      "expiration": "သက်တမ်းကုန်ဆုံး",
+      "authentication": "Authentication",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "decryption": "Decryption",
+      "encryption": "Encryption",
+      "fallbacks": "Fallbacks (တစ်လိုင်းစီ)",
+      "transport": "Transmission",
+      "host": "Host",
+      "wsPath": "WebSocket path",
+      "grpcService": "gRPC service",
+      "http2Path": "HTTP/2 path",
+      "proxyProtocol": "Proxy protocol",
+      "httpObfuscation": "HTTP obfuscation",
+      "sockopt": "Sockopt",
+      "externalProxy": "External proxy",
+      "tlsSni": "SNI",
+      "tlsCipherSuites": "Cipher suites",
+      "tlsMinVersion": "Min TLS version",
+      "tlsMaxVersion": "Max TLS version",
+      "tlsUtls": "uTLS",
+      "tlsAlpn": "ALPN",
+      "tlsAllowInsecure": "Allow insecure",
+      "tlsRejectUnknownSni": "Reject unknown SNI",
+      "tlsCertMode": "Certificate mode",
+      "tlsCertFile": "Certificate file path",
+      "tlsCertContent": "Certificate content",
+      "tlsPublicKeyPath": "Public key path",
+      "tlsPrivateKeyPath": "Private key path",
+      "tlsPublicKeyContent": "Public key content",
+      "tlsPrivateKeyContent": "Private key content",
+      "tlsOcsp": "OCSP stapling",
+      "tlsEchKey": "ECH key",
+      "tlsEchConfig": "ECH config",
+      "tlsEchForceQuery": "ECH force query",
+      "realityShow": "Show",
+      "realityXver": "Xver",
+      "realityUtls": "uTLS",
+      "realityDest": "Dest",
+      "realityServerName": "SNI",
+      "realityShortIds": "Short IDs",
+      "realitySpiderX": "SpiderX",
+      "realityPrivateKey": "Private key",
+      "realityPublicKey": "Public key",
+      "realityMldsaSeed": "mldsa65 seed",
+      "realityMldsaVerify": "mldsa65 verify",
+      "sniffing": "Sniffing ဖွင့်ထားသည်",
+      "tlsMode": "TLS mode"
+    },
+    "help": {
+      "fallbacks": "ပုံစံ: dest:port သို့ dest:port tag; မလိုလျှင် အလွတ်ထားပါ။",
+      "alpn": "Comma ဖြင့် ခွဲထည့်ပါ (ဥပမာ h3,h2,http/1.1).",
+      "shortIds": "Short ID များကို comma ဖြင့် ခွဲထည့်ပါ။",
+      "tlsCipherSuites": "Comma ဖြင့် ခွဲထည့်ပါ (သို့) auto သုံးပါ။"
+    },
+    "options": {
+      "authNone": "None",
+      "authPassword": "Password",
+      "authTls": "TLS certificate",
+      "cipherNone": "None",
+      "cipherAes": "AES-128-GCM",
+      "cipherChaCha": "ChaCha20-Poly1305",
+      "cipherX25519": "X25519 (Post-quantum မဟုတ်)",
+      "cipherMlKem": "ML-KEM-768 (Post-quantum)",
+      "securityNone": "None",
+      "securityTls": "TLS",
+      "securityReality": "Reality",
+      "certModePath": "File Path",
+      "certModeContent": "File Content"
+    },
+    "columns": {
+      "name": "အမည်",
+      "protocol": "Protocol",
+      "port": "Port",
+      "transport": "Transport",
+      "tls": "TLS",
+      "actions": "လုပ်ဆောင်ချက်"
+    },
+    "buttons": {
+      "create": "Inbound ဖန်တီးမည်",
+      "creating": "ဖန်တီးနေသည်...",
+      "apply": "Apply",
+      "applying": "Applying...",
+      "generateKeys": "Key အသစ်ထုတ်မည်",
+      "clearKeys": "Clear",
+      "setCertFromPanel": "Panel မှ Cert ထည့်မည်",
+      "getNewEch": "ECH Cert အသစ်ထုတ်မည်",
+      "getNewCert": "Cert အသစ်ထုတ်မည်",
+      "getNewSeed": "Seed အသစ်ထုတ်မည်",
+      "clear": "Clear"
+    },
+    "notices": {
+      "apiUnavailable": "API မရနိုင်ပါ။ Preview mode ဖြင့် creation ကို ဆက်လက်သုံးနိုင်သည်။",
+      "nodesUnavailable": "Node list မရနိုင်ပါ။ Refresh ပြီး ပြန်ရွေးပါ။",
+      "selectTargetNode": "Target node ကို ရွေးပါ။",
+      "writeAccessDenied": "Inbound ဖန်တီး/ပြင်ဆင်ရန် ခွင့်ပြုချက်မရှိပါ။",
+      "applyAccessDenied": "Inbound apply ပြုလုပ်ရန် ခွင့်ပြုချက်မရှိပါ။",
+      "created": "Inbound ဖန်တီးပြီးပါပြီ။",
+      "previewAdded": "API မရနိုင်ပါ။ Local preview inbound ထည့်ပြီးပါပြီ။",
+      "applied": "Inbound apply ပြီးပါပြီ ({{status}}) / {{core}}.",
+      "applyFailed": "Apply မအောင်မြင်ပါ။"
+    }
+  },
+  "subscriptions": {
+    "title": "Subscription များ",
+    "subtitle": "Token နှင့် client format များ",
+    "loading": "Subscription များ တင်နေသည်...",
+    "fields": {
+      "user": "User",
+      "formats": "Format များ",
+      "formatFilter": "Format",
+      "includeRevoked": "Revoked ပါ ထည့်ပြမည်"
+    },
+    "options": {
+      "all": "အားလုံး"
+    },
+    "buttons": {
+      "createRotate": "Token ဖန်တီး / ပြန်လည်ထုတ်မည်",
+      "copyUrl": "URL ကူးမည်",
+      "rotate": "Rotate",
+      "revoke": "Revoke"
+    },
+    "columns": {
+      "user": "User",
+      "token": "Token",
+      "formats": "Format များ",
+      "updated": "Updated",
+      "status": "အခြေအနေ",
+      "actions": "လုပ်ဆောင်ချက်"
+    },
+    "status": {
+      "active": "active",
+      "revoked": "revoked"
+    },
+    "empty": "Subscription မရှိသေးပါ။ အပေါ်က form မှတစ်ဆင့် ဖန်တီးပါ။",
+    "notices": {
+      "apiUnavailable": "API မရနိုင်ပါ။ Subscription action များကို ပိတ်ထားသည်။",
+      "usersUnavailable": "Subscription ဖန်တီးရန် user list မရနိုင်ပါ။",
+      "writeAccessDenied": "Subscription token rotate/revoke လုပ်ရန် ခွင့်ပြုချက်မရှိပါ။",
+      "selectUserAndFormat": "User တစ်ယောက်နှင့် format အနည်းဆုံးတစ်ခု ရွေးပါ။",
+      "tokenUpdated": "Subscription token ကို update ပြီးပါပြီ။",
+      "updateFailed": "Update မအောင်မြင်ပါ။",
+      "rotatedForUser": "{{username}} အတွက် token rotate လုပ်ပြီးပါပြီ။",
+      "rotationFailed": "Rotation မအောင်မြင်ပါ။",
+      "revokedForUser": "{{username}} အတွက် token revoke လုပ်ပြီးပါပြီ။",
+      "revokeFailed": "Revoke မအောင်မြင်ပါ။",
+      "noUrl": "URL မရှိပါ။",
+      "copiedForUser": "{{username}} အတွက် URL ကို ကူးယူပြီးပါပြီ။",
+      "clipboardUnavailable": "ဤ browser context တွင် clipboard မရနိုင်ပါ။"
+    }
+  },
+  "settings": {
+    "title": "ဆက်တင်များ",
+    "subtitle": "Security, theme နှင့် ဘာသာစကား",
+    "accessDenied": "ဤအပိုင်းကို ကြည့်ရှုရန် သို့မဟုတ် ပြင်ဆင်ရန် ခွင့်ပြုချက်မရှိပါ။",
+    "appearance": {
+      "title": "Appearance",
+      "subtitle": "Theme + locale preferences",
+      "themeLabel": "Theme",
+      "languageLabel": "Language"
+    },
+    "security": {
+      "title": "Admin Security",
+      "subtitle": "Admin secret နှင့် TOTP code ကို စစ်ဆေးပါ",
+      "fields": {
+        "totpCode": "TOTP code",
+        "totpPlaceholder": "6-digit code ထည့်ပါ"
+      },
+      "buttons": {
+        "verify": "Code စစ်မည်",
+        "verifying": "စစ်နေသည်..."
+      },
+      "notices": {
+        "missingCode": "TOTP code ကို အရင်ထည့်ပါ။",
+        "verifySuccess": "TOTP verification အောင်မြင်ပါသည်။",
+        "verifyDisabled": "ဤ admin အတွက် TOTP မဖွင့်ထားပါ။",
+        "verifyFailed": "TOTP verification မအောင်မြင်ပါ။"
+      }
+    },
+    "trust": {
+      "title": "Node Trust Rotation",
+      "subtitle": "Pinned fingerprint + certificate lifecycle",
+      "fields": {
+        "node": "Node",
+        "validityDays": "Cert validity (days)"
+      },
+      "buttons": {
+        "rotate": "Certificate rotate မည်",
+        "rotating": "Rotating...",
+        "refresh": "Trust state refresh"
+      },
+      "metrics": {
+        "nodeHost": "Node host",
+        "pinnedFingerprint": "Pinned fingerprint",
+        "agentFingerprint": "Agent fingerprint",
+        "certExpires": "Cert expires",
+        "lastRotated": "နောက်ဆုံး rotate",
+        "controlPlane": "control plane",
+        "agentCert": "agent cert",
+        "notPinned": "(မ pinned ထားပါ)",
+        "unavailable": "(မရနိုင်ပါ)",
+        "loading": "တင်နေသည်...",
+        "reachable": "reachable",
+        "unreachable": "unreachable"
+      },
+      "notices": {
+        "selectNode": "Node ကို အရင်ရွေးပါ။",
+        "rotated": "Node certificate rotate ပြီး fingerprint ကို ပြန် pin လုပ်ပြီးပါပြီ။",
+        "rotateFailed": "Rotation မအောင်မြင်ပါ။",
+        "nodesUnavailable": "Node များကို မတင်နိုင်ပါ။",
+        "stateUnavailable": "Trust state ကို မတင်နိုင်ပါ။"
+      }
+    },
+    "rbac": {
+      "title": "Admin Access Control",
+      "subtitle": "System role များသတ်မှတ်ပြီး least privilege ကို အသုံးချပါ",
+      "fields": {
+        "admin": "Admin",
+        "roles": "Roles"
+      },
+      "buttons": {
+        "save": "Role များသိမ်းမည်",
+        "saving": "သိမ်းနေသည်...",
+        "refresh": "Refresh"
+      },
+      "notices": {
+        "selectAdmin": "Admin ကို အရင်ရွေးပါ။",
+        "updated": "Role များ update လုပ်ပြီးပါပြီ။",
+        "updateFailed": "Role update မအောင်မြင်ပါ။",
+        "adminsUnavailable": "Admin များကို မတင်နိုင်ပါ။",
+        "rolesUnavailable": "Role များကို မတင်နိုင်ပါ။"
+      }
+    },
+    "sessions": {
+      "title": "Admin Session များ",
+      "subtitle": "အသုံးပြုနေသော device session များကို စစ်ဆေးပြီး stale session များကို revoke လုပ်ပါ",
+      "buttons": {
+        "refresh": "Session များ refresh",
+        "revoke": "Revoke",
+        "revokeOthers": "အခြား session များ revoke",
+        "revokeAll": "Session အားလုံး revoke",
+        "revoking": "Revoke လုပ်နေသည်..."
+      },
+      "metrics": {
+        "unknownClient": "Client မသိရှိ",
+        "currentSession": "လက်ရှိ session",
+        "activeSession": "အသုံးပြုနေသော session",
+        "revokedSession": "revoke လုပ်ပြီး session",
+        "lastSeen": "နောက်ဆုံးအသုံးပြုချိန်",
+        "empty": "Session မရှိပါ"
+      },
+      "notices": {
+        "revoked": "Session revoke လုပ်ပြီးပါပြီ။",
+        "revokedOthers": "အခြား session {{count}} ခု revoke လုပ်ပြီးပါပြီ။",
+        "revokedAll": "Session {{count}} ခု revoke လုပ်ပြီးပါပြီ (လက်ရှိ session ပါဝင်နိုင်သည်)။",
+        "revokeFailed": "Session revoke မအောင်မြင်ပါ။",
+        "loadFailed": "Session များကို မတင်နိုင်ပါ။"
+      }
+    },
+    "backup": {
+      "title": "Backup နှင့် Restore",
+      "subtitle": "Snapshot export လုပ်ပြီး merge/replace restore ကို အသုံးပြုပါ",
+      "fields": {
+        "mode": "Import mode",
+        "snapshotJson": "Snapshot JSON"
+      },
+      "options": {
+        "merge": "ရှိပြီးသား data ထဲသို့ ပေါင်းထည့်မည်",
+        "replace": "ရှိပြီးသား data ကို အစားထိုးမည်"
+      },
+      "buttons": {
+        "export": "Snapshot export",
+        "preview": "Import preview",
+        "apply": "Import apply",
+        "working": "လုပ်ဆောင်နေသည်..."
+      },
+      "panels": {
+        "preview": "Preview",
+        "applyResult": "Apply result",
+        "warnings": "သတိပေးချက်များ"
+      },
+      "metrics": {
+        "profiles": "Profiles",
+        "users": "Users",
+        "nodes": "Nodes",
+        "inbounds": "Inbounds",
+        "assignments": "Assignments",
+        "subscriptions": "Subscriptions",
+        "profilesCreated": "Profiles ဖန်တီးပြီး",
+        "profilesUpdated": "Profiles ပြင်ဆင်ပြီး",
+        "usersCreated": "Users ဖန်တီးပြီး",
+        "usersUpdated": "Users ပြင်ဆင်ပြီး",
+        "nodesCreated": "Nodes ဖန်တီးပြီး",
+        "nodesUpdated": "Nodes ပြင်ဆင်ပြီး",
+        "inboundsCreated": "Inbounds ဖန်တီးပြီး",
+        "inboundsUpdated": "Inbounds ပြင်ဆင်ပြီး",
+        "assignmentsCreated": "Assignments ဖန်တီးပြီး",
+        "assignmentsUpdated": "Assignments ပြင်ဆင်ပြီး",
+        "subscriptionsCreated": "Subscriptions ဖန်တီးပြီး",
+        "subscriptionsUpdated": "Subscriptions ပြင်ဆင်ပြီး",
+        "notice": "အသိပေးချက်",
+        "found": "တွေ့ရှိ"
+      },
+      "notices": {
+        "emptyPayload": "Snapshot JSON ကို အရင် export လုပ်ပါ သို့မဟုတ် paste လုပ်ပါ။",
+        "invalidJson": "Snapshot JSON မမှန်ကန်ပါ။",
+        "exported": "Snapshot export လုပ်ပြီးပါပြီ။",
+        "exportFailed": "Export မအောင်မြင်ပါ။",
+        "previewReady": "Backup import preview အဆင်သင့်ဖြစ်ပါပြီ။",
+        "previewFailed": "Backup import preview မအောင်မြင်ပါ။",
+        "importApplied": "Backup import apply ပြီးပါပြီ။",
+        "importFailed": "Backup import မအောင်မြင်ပါ။",
+        "noWarnings": "သတိပေးချက် မရှိပါ"
+      }
+    },
+    "importer": {
+      "title": "Migration Importer",
+      "subtitle": "Marzban နှင့် 3x-ui snapshot များကို XG-One သို့ တင်သွင်းပါ",
+      "steps": {
+        "configure": "Target သတ်မှတ်ခြင်း",
+        "payload": "Payload စစ်ဆေးခြင်း",
+        "preview": "အကျိုးသက်ရောက်မှု ကြည့်ရှုခြင်း",
+        "apply": "Import အကောင်အထည်ဖော်ခြင်း"
+      },
+      "stepStatus": {
+        "complete": "ပြီးစီး",
+        "active": "ဆောင်ရွက်နေသည်",
+        "warning": "ပြင်ဆင်ရန်လိုသည်",
+        "pending": "စောင့်ဆိုင်းနေသည်"
+      },
+      "badges": {
+        "targetReady": "Target အဆင်သင့်",
+        "targetMissing": "Target host/name မပြည့်စုံပါ",
+        "payloadValid": "Payload JSON မှန်ကန်သည်",
+        "payloadInvalid": "Payload JSON မမှန်ကန်ပါ",
+        "conflicts": "Port conflict {{count}} ခု",
+        "conflictsPending": "Conflict ကြည့်ရန် preview လုပ်ပါ",
+        "mapping": "Protocol mapping {{mapped}}/{{total}}",
+        "mappingPending": "Protocol map ကြည့်ရန် preview လုပ်ပါ"
+      },
+      "fields": {
+        "source": "ရင်းမြစ်",
+        "targetNodeName": "Target node အမည်",
+        "targetNodeHost": "Target node host",
+        "conflictStrategy": "Port conflict စနစ်",
+        "createMissingInbounds": "Imported payload ထဲက missing inbound များကို ဖန်တီးပါ",
+        "exportJson": "Export JSON"
+      },
+      "options": {
+        "sourceMarzban": "Marzban",
+        "source3xui": "3x-ui",
+        "conflictSkip": "Conflict inbound ကို ကျော်ပါ",
+        "conflictRenumber": "Conflict inbound ကို port အသစ်နံပါတ်ပေးပါ",
+        "conflictOverwrite": "တူညီသော port ရှိ existing inbound ကို အစားထိုးပါ",
+        "autoSelectByProtocol": "Protocol အလိုက် auto-select"
+      },
+      "buttons": {
+        "loadSample": "Sample ထည့်မည်",
+        "working": "လုပ်ဆောင်နေသည်...",
+        "preview": "Preview",
+        "apply": "Import အကောင်အထည်ဖော်"
+      },
+      "panels": {
+        "preview": "Preview",
+        "protocolMapping": "Protocol mapping",
+        "warnings": "သတိပေးချက်များ",
+        "portConflicts": "Port conflicts",
+        "applyResult": "Apply ရလဒ်",
+        "apply": "Apply"
+      },
+      "metrics": {
+        "users": "အသုံးပြုသူများ",
+        "inbounds": "Inbound များ",
+        "subscriptions": "Subscriptions",
+        "assignments": "Assignments",
+        "detected": "တွေ့ရှိ",
+        "hinted": "ခန့်မှန်း",
+        "possible": "ဖြစ်နိုင်",
+        "notice": "အသိပေးချက်",
+        "port": "Port",
+        "targetNode": "target node",
+        "usersCreated": "Users ဖန်တီးပြီး",
+        "usersUpdated": "Users ပြင်ဆင်ပြီး",
+        "inboundsCreated": "Inbound ဖန်တီးပြီး",
+        "inboundsOverwritten": "Inbound အစားထိုးပြီး",
+        "inboundsRenumbered": "Inbound နံပါတ်ပြောင်းပြီး",
+        "inboundsSkipped": "Inbound ကျော်ပြီး",
+        "new": "အသစ်",
+        "conflicts": "conflict",
+        "existing": "ရှိပြီးသား",
+        "linked": "ချိတ်ဆက်ပြီး",
+        "created": "ဖန်တီးပြီး"
+      },
+      "notices": {
+        "invalidJson": "JSON payload မမှန်ကန်ပါ။ Format ပြင်ပြီး ထပ်စမ်းပါ။",
+        "previewRequired": "Import apply မလုပ်မီ preview ကို အရင် run လုပ်ပါ။",
+        "previewReady": "Preview ဖန်တီးပြီးပါပြီ။",
+        "previewFailed": "Preview မအောင်မြင်ပါ။",
+        "importCompleted": "Import ပြီးစီးပါပြီ။",
+        "importFailed": "Import apply မအောင်မြင်ပါ။",
+        "noProtocolsDetected": "Payload မှ protocol data မတွေ့ပါ။",
+        "noWarnings": "သတိပေးချက် မရှိပါ",
+        "noPortConflicts": "Port conflict မရှိပါ"
+      }
+    }
+  },
+  "theme": {
+    "light": "အလင်း",
+    "dark": "အမှောင်"
+  },
+  "language": {
+    "english": "အင်္ဂလိပ်",
+    "burmese": "မြန်မာ"
+  }
+}

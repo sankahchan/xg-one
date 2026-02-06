@@ -1,0 +1,142 @@
+:root {
+  --xg-font-heading: "Sora", sans-serif;
+  --xg-font-body: "IBM Plex Sans", sans-serif;
+  --xg-font-mono: "JetBrains Mono", monospace;
+
+  --xg-bg: #f4f7fd;
+  --xg-surface: #ffffff;
+  --xg-surface-2: #eef3ff;
+  --xg-border: #dbe6ff;
+  --xg-text: #15244a;
+  --xg-text-muted: #5a6a92;
+
+  --xg-primary: #0e5bea;
+  --xg-accent: #12b5a5;
+  --xg-success: #1f9d63;
+  --xg-warning: #d98a00;
+  --xg-danger: #d64545;
+
+  --xg-shadow: 0 12px 36px rgba(12, 48, 130, 0.12);
+}
+
+:root[data-theme="dark"] {
+  --xg-bg: #081326;
+  --xg-surface: #101f3a;
+  --xg-surface-2: #132849;
+  --xg-border: #203a66;
+  --xg-text: #e8efff;
+  --xg-text-muted: #a9b9df;
+  --xg-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+}
+
+.xg-card {
+  background: linear-gradient(165deg, var(--xg-surface), var(--xg-surface-2));
+  border: 1px solid var(--xg-border);
+  border-radius: 16px;
+  box-shadow: var(--xg-shadow);
+  padding: 1rem;
+}
+
+.xg-button {
+  border: 0;
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  font-weight: 600;
+  font-family: var(--xg-font-body);
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+.xg-button:hover {
+  transform: translateY(-1px);
+}
+
+.xg-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.xg-button--primary {
+  background: linear-gradient(120deg, var(--xg-primary), #2d7aff);
+  color: #fff;
+}
+
+.xg-button--ghost {
+  background: transparent;
+  color: var(--xg-text);
+  border: 1px solid var(--xg-border);
+}
+
+.xg-button--danger {
+  background: var(--xg-danger);
+  color: #fff;
+}
+
+.xg-chip {
+  display: inline-flex;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+}
+
+.xg-chip--neutral {
+  background: color-mix(in srgb, var(--xg-primary) 10%, transparent);
+  color: var(--xg-text);
+}
+
+.xg-chip--ok {
+  background: color-mix(in srgb, var(--xg-success) 15%, transparent);
+  color: var(--xg-success);
+}
+
+.xg-chip--warn {
+  background: color-mix(in srgb, var(--xg-warning) 14%, transparent);
+  color: var(--xg-warning);
+}
+
+.xg-chip--bad {
+  background: color-mix(in srgb, var(--xg-danger) 14%, transparent);
+  color: var(--xg-danger);
+}
+
+.xg-metric__label {
+  color: var(--xg-text-muted);
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.xg-metric__value {
+  color: var(--xg-text);
+  margin: 0.25rem 0;
+  font-size: 1.55rem;
+  font-family: var(--xg-font-heading);
+}
+
+.xg-metric__delta {
+  margin: 0;
+  color: var(--xg-accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.xg-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.xg-section-title h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-family: var(--xg-font-heading);
+}
+
+.xg-section-title p {
+  margin: 0.2rem 0 0;
+  color: var(--xg-text-muted);
+  font-size: 0.9rem;
+}

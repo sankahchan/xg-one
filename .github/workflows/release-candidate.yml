@@ -1,0 +1,62 @@
+name: Release Candidate
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Target version (e.g. 0.2.0-rc.1)"
+        required: true
+        type: string
+      overwrite_notes:
+        description: "Overwrite existing docs/releases/vX.Y.Z.md if it exists"
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install
+      - run: npm run install:e2e
+      - run: pip install -e apps/control-api[dev]
+      - run: pip install -e apps/node-agent[dev]
+      - run: npm run release:check
+
+  prepare-artifacts:
+    runs-on: ubuntu-latest
+    needs: validate
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install
+      - run: |
+          if [ "${{ github.event.inputs.overwrite_notes }}" = "true" ]; then
+            python3 scripts/release_manager.py prepare --version "${{ github.event.inputs.version }}" --force
+          else
+            python3 scripts/release_manager.py prepare --version "${{ github.event.inputs.version }}"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-rc-${{ github.event.inputs.version }}
+          path: |
+            CHANGELOG.md
+            docs/releases/v${{ github.event.inputs.version }}.md
+            package.json
+            apps/admin-web/package.json
+            packages/api-client/package.json
+            packages/ui-kit/package.json
+            apps/control-api/pyproject.toml
+            apps/node-agent/pyproject.toml

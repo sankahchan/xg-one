@@ -1,0 +1,526 @@
+{
+  "brand": "XG-One",
+  "tagline": "Multi-Protocol Panel",
+  "app": {
+    "loadingPage": "Loading page...",
+    "loadingAccess": "Loading access policy...",
+    "toolbar": {
+      "secureOps": "Secure operations cockpit",
+      "themeMode": "Theme: {{mode}}",
+      "logout": "Logout"
+    },
+    "shell": {
+      "secureChannelActive": "Secure channel active"
+    }
+  },
+  "login": {
+    "title": "XG-One Access",
+    "subtitle": "Sign in to manage multi-protocol nodes and users.",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "previewMode": "Preview mode"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "nodes": "Nodes",
+    "inbounds": "Inbounds",
+    "subscriptions": "Subscriptions",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Operations cockpit",
+    "subtitle": "Monitor health, usage, and drift at a glance",
+    "kpis": {
+      "activeUsers": "Active users",
+      "onlineNodes": "Online nodes",
+      "applySuccess": "Apply success",
+      "usageThroughput": "Usage throughput",
+      "last24h": "last 24h",
+      "today": "today"
+    },
+    "charts": {
+      "usageTrend": "Usage trend",
+      "dailyAggregate": "Daily aggregate GB"
+    },
+    "events": {
+      "title": "Recent events",
+      "subtitle": "Audit + automation feed",
+      "inboundApply": "Inbound apply",
+      "tokenRotated": "Token rotated",
+      "driftDetected": "Drift detected",
+      "nodeRecovered": "Node recovered",
+      "time2m": "2m ago",
+      "time7m": "7m ago",
+      "time12m": "12m ago",
+      "time22m": "22m ago"
+    }
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "Quota, expiry, and status control",
+    "searchPlaceholder": "Search username",
+    "loading": "Loading users...",
+    "previewNotice": "API unavailable, showing local preview data.",
+    "columns": {
+      "username": "Username",
+      "status": "Status",
+      "quota": "Quota",
+      "used": "Used",
+      "tags": "Tags"
+    }
+  },
+  "nodes": {
+    "title": "Nodes",
+    "subtitle": "Runtime health and sync state",
+    "previewNotice": "API unavailable, showing local preview data.",
+    "metrics": {
+      "latency": "Latency",
+      "drift": "Drift",
+      "apply": "Apply"
+    }
+  },
+  "inbounds": {
+    "title": "Inbounds",
+    "subtitle": "Protocol ports and transport configs",
+    "wizard": {
+      "title": "Creation wizard",
+      "subtitle": "Protocol and conflict-safe port setup"
+    },
+    "list": {
+      "title": "Inbound list",
+      "subtitle": "Conflict detection ready"
+    },
+    "sections": {
+      "general": "General",
+      "client": "Client",
+      "transport": "Transmission",
+      "security": "Security",
+      "sniffing": "Sniffing"
+    },
+    "fields": {
+      "enabled": "Enabled",
+      "node": "Node",
+      "name": "Name",
+      "remark": "Remark",
+      "protocol": "Protocol",
+      "listenIp": "Listen IP",
+      "port": "Port",
+      "totalTraffic": "Total traffic (GB)",
+      "expiration": "Expiration",
+      "authentication": "Authentication",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "decryption": "Decryption",
+      "encryption": "Encryption",
+      "fallbacks": "Fallbacks (one per line)",
+      "transport": "Transmission",
+      "host": "Host",
+      "wsPath": "WebSocket path",
+      "grpcService": "gRPC service",
+      "http2Path": "HTTP/2 path",
+      "proxyProtocol": "Proxy protocol",
+      "httpObfuscation": "HTTP obfuscation",
+      "sockopt": "Sockopt",
+      "externalProxy": "External proxy",
+      "tlsSni": "SNI",
+      "tlsCipherSuites": "Cipher suites",
+      "tlsMinVersion": "Min TLS version",
+      "tlsMaxVersion": "Max TLS version",
+      "tlsUtls": "uTLS",
+      "tlsAlpn": "ALPN",
+      "tlsAllowInsecure": "Allow insecure",
+      "tlsRejectUnknownSni": "Reject unknown SNI",
+      "tlsCertMode": "Certificate mode",
+      "tlsCertFile": "Certificate file path",
+      "tlsCertContent": "Certificate content",
+      "tlsPublicKeyPath": "Public key path",
+      "tlsPrivateKeyPath": "Private key path",
+      "tlsPublicKeyContent": "Public key content",
+      "tlsPrivateKeyContent": "Private key content",
+      "tlsOcsp": "OCSP stapling",
+      "tlsEchKey": "ECH key",
+      "tlsEchConfig": "ECH config",
+      "tlsEchForceQuery": "ECH force query",
+      "realityShow": "Show",
+      "realityXver": "Xver",
+      "realityUtls": "uTLS",
+      "realityDest": "Dest",
+      "realityServerName": "SNI",
+      "realityShortIds": "Short IDs",
+      "realitySpiderX": "SpiderX",
+      "realityPrivateKey": "Private key",
+      "realityPublicKey": "Public key",
+      "realityMldsaSeed": "mldsa65 seed",
+      "realityMldsaVerify": "mldsa65 verify",
+      "sniffing": "Sniffing enabled",
+      "tlsMode": "TLS mode"
+    },
+    "help": {
+      "fallbacks": "Format: dest:port or dest:port tag; leave blank to disable.",
+      "alpn": "Comma-separated list (e.g. h3,h2,http/1.1).",
+      "shortIds": "Comma-separated short IDs.",
+      "tlsCipherSuites": "Comma-separated list or use auto."
+    },
+    "options": {
+      "authNone": "None",
+      "authPassword": "Password",
+      "authTls": "TLS certificate",
+      "cipherNone": "None",
+      "cipherAes": "AES-128-GCM",
+      "cipherChaCha": "ChaCha20-Poly1305",
+      "cipherX25519": "X25519 (Not post-quantum)",
+      "cipherMlKem": "ML-KEM-768 (Post-quantum)",
+      "securityNone": "None",
+      "securityTls": "TLS",
+      "securityReality": "Reality",
+      "certModePath": "File Path",
+      "certModeContent": "File Content"
+    },
+    "columns": {
+      "name": "Name",
+      "protocol": "Protocol",
+      "port": "Port",
+      "transport": "Transport",
+      "tls": "TLS",
+      "actions": "Actions"
+    },
+    "buttons": {
+      "create": "Create inbound",
+      "creating": "Creating...",
+      "apply": "Apply",
+      "applying": "Applying...",
+      "generateKeys": "Get new keys",
+      "clearKeys": "Clear",
+      "setCertFromPanel": "Set Cert from Panel",
+      "getNewEch": "Get New ECH Cert",
+      "getNewCert": "Get New Cert",
+      "getNewSeed": "Get New Seed",
+      "clear": "Clear"
+    },
+    "notices": {
+      "apiUnavailable": "API unavailable, creation works in preview mode.",
+      "nodesUnavailable": "Unable to load nodes, select a node after refresh.",
+      "selectTargetNode": "Select a target node.",
+      "writeAccessDenied": "You do not have permission to create or update inbounds.",
+      "applyAccessDenied": "You do not have permission to apply inbounds.",
+      "created": "Inbound created.",
+      "previewAdded": "API unavailable. Added a local preview inbound.",
+      "applied": "Inbound applied ({{status}}) using {{core}}.",
+      "applyFailed": "Apply failed."
+    }
+  },
+  "subscriptions": {
+    "title": "Subscriptions",
+    "subtitle": "Tokens and client formats",
+    "loading": "Loading subscriptions...",
+    "fields": {
+      "user": "User",
+      "formats": "Formats",
+      "formatFilter": "Format",
+      "includeRevoked": "Include revoked"
+    },
+    "options": {
+      "all": "All"
+    },
+    "buttons": {
+      "createRotate": "Create / Rotate token",
+      "copyUrl": "Copy URL",
+      "rotate": "Rotate",
+      "revoke": "Revoke"
+    },
+    "columns": {
+      "user": "User",
+      "token": "Token",
+      "formats": "Formats",
+      "updated": "Updated",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "active",
+      "revoked": "revoked"
+    },
+    "empty": "No subscriptions yet. Create one from the form above.",
+    "notices": {
+      "apiUnavailable": "API unavailable, subscription actions are disabled.",
+      "usersUnavailable": "Unable to load users for subscription creation.",
+      "writeAccessDenied": "You do not have permission to rotate or revoke subscriptions.",
+      "selectUserAndFormat": "Select a user and at least one format.",
+      "tokenUpdated": "Subscription token updated.",
+      "updateFailed": "Update failed.",
+      "rotatedForUser": "Rotated token for {{username}}.",
+      "rotationFailed": "Rotation failed.",
+      "revokedForUser": "Revoked token for {{username}}.",
+      "revokeFailed": "Revoke failed.",
+      "noUrl": "No URL available.",
+      "copiedForUser": "Copied URL for {{username}}.",
+      "clipboardUnavailable": "Clipboard unavailable in this browser context."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Security, theme, and localization",
+    "accessDenied": "You do not have permission to view or change this section.",
+    "appearance": {
+      "title": "Appearance",
+      "subtitle": "Theme + locale preferences",
+      "themeLabel": "Theme",
+      "languageLabel": "Language"
+    },
+    "security": {
+      "title": "Admin Security",
+      "subtitle": "Verify TOTP code against the configured admin secret",
+      "fields": {
+        "totpCode": "TOTP code",
+        "totpPlaceholder": "Enter 6-digit code"
+      },
+      "buttons": {
+        "verify": "Verify code",
+        "verifying": "Verifying..."
+      },
+      "notices": {
+        "missingCode": "Enter a TOTP code first.",
+        "verifySuccess": "TOTP verification succeeded.",
+        "verifyDisabled": "TOTP is not enabled for this admin.",
+        "verifyFailed": "TOTP verification failed."
+      }
+    },
+    "trust": {
+      "title": "Node Trust Rotation",
+      "subtitle": "Pinned fingerprint + certificate lifecycle",
+      "fields": {
+        "node": "Node",
+        "validityDays": "Cert validity (days)"
+      },
+      "buttons": {
+        "rotate": "Rotate certificate",
+        "rotating": "Rotating...",
+        "refresh": "Refresh trust state"
+      },
+      "metrics": {
+        "nodeHost": "Node host",
+        "pinnedFingerprint": "Pinned fingerprint",
+        "agentFingerprint": "Agent fingerprint",
+        "certExpires": "Cert expires",
+        "lastRotated": "Last rotated",
+        "controlPlane": "control plane",
+        "agentCert": "agent cert",
+        "notPinned": "(not pinned)",
+        "unavailable": "(unavailable)",
+        "loading": "Loading...",
+        "reachable": "reachable",
+        "unreachable": "unreachable"
+      },
+      "notices": {
+        "selectNode": "Select a node first.",
+        "rotated": "Node certificate rotated and fingerprint re-pinned.",
+        "rotateFailed": "Rotation failed.",
+        "nodesUnavailable": "Unable to load nodes.",
+        "stateUnavailable": "Unable to load trust state."
+      }
+    },
+    "rbac": {
+      "title": "Admin Access Control",
+      "subtitle": "Assign system roles and enforce least privilege",
+      "fields": {
+        "admin": "Admin",
+        "roles": "Roles"
+      },
+      "buttons": {
+        "save": "Save roles",
+        "saving": "Saving...",
+        "refresh": "Refresh"
+      },
+      "notices": {
+        "selectAdmin": "Select an admin first.",
+        "updated": "Roles updated.",
+        "updateFailed": "Role update failed.",
+        "adminsUnavailable": "Unable to load admins.",
+        "rolesUnavailable": "Unable to load roles."
+      }
+    },
+    "sessions": {
+      "title": "Admin Sessions",
+      "subtitle": "Review active devices and revoke stale sessions",
+      "buttons": {
+        "refresh": "Refresh sessions",
+        "revoke": "Revoke",
+        "revokeOthers": "Revoke other sessions",
+        "revokeAll": "Revoke all sessions",
+        "revoking": "Revoking..."
+      },
+      "metrics": {
+        "unknownClient": "Unknown client",
+        "currentSession": "current session",
+        "activeSession": "active session",
+        "revokedSession": "revoked session",
+        "lastSeen": "Last seen",
+        "empty": "No sessions found"
+      },
+      "notices": {
+        "revoked": "Session revoked.",
+        "revokedOthers": "Revoked {{count}} other session(s).",
+        "revokedAll": "Revoked {{count}} session(s), including current when applicable.",
+        "revokeFailed": "Failed to revoke session.",
+        "loadFailed": "Unable to load sessions."
+      }
+    },
+    "backup": {
+      "title": "Backup & Restore",
+      "subtitle": "Export snapshots and apply merge/replace restores",
+      "fields": {
+        "mode": "Import mode",
+        "snapshotJson": "Snapshot JSON"
+      },
+      "options": {
+        "merge": "Merge into existing data",
+        "replace": "Replace existing data"
+      },
+      "buttons": {
+        "export": "Export snapshot",
+        "preview": "Preview import",
+        "apply": "Apply import",
+        "working": "Working..."
+      },
+      "panels": {
+        "preview": "Preview",
+        "applyResult": "Apply result",
+        "warnings": "Warnings"
+      },
+      "metrics": {
+        "profiles": "Profiles",
+        "users": "Users",
+        "nodes": "Nodes",
+        "inbounds": "Inbounds",
+        "assignments": "Assignments",
+        "subscriptions": "Subscriptions",
+        "profilesCreated": "Profiles created",
+        "profilesUpdated": "Profiles updated",
+        "usersCreated": "Users created",
+        "usersUpdated": "Users updated",
+        "nodesCreated": "Nodes created",
+        "nodesUpdated": "Nodes updated",
+        "inboundsCreated": "Inbounds created",
+        "inboundsUpdated": "Inbounds updated",
+        "assignmentsCreated": "Assignments created",
+        "assignmentsUpdated": "Assignments updated",
+        "subscriptionsCreated": "Subscriptions created",
+        "subscriptionsUpdated": "Subscriptions updated",
+        "notice": "Notice",
+        "found": "found"
+      },
+      "notices": {
+        "emptyPayload": "Paste or export snapshot JSON first.",
+        "invalidJson": "Snapshot JSON is invalid.",
+        "exported": "Snapshot exported.",
+        "exportFailed": "Export failed.",
+        "previewReady": "Backup import preview ready.",
+        "previewFailed": "Backup import preview failed.",
+        "importApplied": "Backup import applied.",
+        "importFailed": "Backup import failed.",
+        "noWarnings": "No warnings"
+      }
+    },
+    "importer": {
+      "title": "Migration Importer",
+      "subtitle": "Import Marzban and 3x-ui snapshots into XG-One",
+      "steps": {
+        "configure": "Configure target",
+        "payload": "Validate payload",
+        "preview": "Preview impact",
+        "apply": "Apply import"
+      },
+      "stepStatus": {
+        "complete": "Done",
+        "active": "In progress",
+        "warning": "Needs attention",
+        "pending": "Waiting"
+      },
+      "badges": {
+        "targetReady": "Target ready",
+        "targetMissing": "Target host/name missing",
+        "payloadValid": "Payload JSON valid",
+        "payloadInvalid": "Payload JSON invalid",
+        "conflicts": "{{count}} port conflict(s)",
+        "conflictsPending": "Run preview for conflicts",
+        "mapping": "Mapped protocols {{mapped}}/{{total}}",
+        "mappingPending": "Run preview for protocol map"
+      },
+      "fields": {
+        "source": "Source",
+        "targetNodeName": "Target node name",
+        "targetNodeHost": "Target node host",
+        "conflictStrategy": "Port conflict strategy",
+        "createMissingInbounds": "Create missing inbounds from imported payload",
+        "exportJson": "Export JSON"
+      },
+      "options": {
+        "sourceMarzban": "Marzban",
+        "source3xui": "3x-ui",
+        "conflictSkip": "Skip conflicting inbound",
+        "conflictRenumber": "Auto-renumber conflicting inbound",
+        "conflictOverwrite": "Overwrite existing inbound on same port",
+        "autoSelectByProtocol": "Auto-select by protocol"
+      },
+      "buttons": {
+        "loadSample": "Load sample",
+        "working": "Working...",
+        "preview": "Preview",
+        "apply": "Apply import"
+      },
+      "panels": {
+        "preview": "Preview",
+        "protocolMapping": "Protocol mapping",
+        "warnings": "Warnings",
+        "portConflicts": "Port conflicts",
+        "applyResult": "Apply result",
+        "apply": "Apply"
+      },
+      "metrics": {
+        "users": "Users",
+        "inbounds": "Inbounds",
+        "subscriptions": "Subscriptions",
+        "assignments": "Assignments",
+        "detected": "detected",
+        "hinted": "hinted",
+        "possible": "possible",
+        "notice": "Notice",
+        "port": "Port",
+        "targetNode": "target node",
+        "usersCreated": "Users created",
+        "usersUpdated": "Users updated",
+        "inboundsCreated": "Inbounds created",
+        "inboundsOverwritten": "Inbounds overwritten",
+        "inboundsRenumbered": "Inbounds renumbered",
+        "inboundsSkipped": "Inbounds skipped",
+        "new": "new",
+        "conflicts": "conflicts",
+        "existing": "existing",
+        "linked": "linked",
+        "created": "created"
+      },
+      "notices": {
+        "invalidJson": "Invalid JSON payload. Fix format and try again.",
+        "previewRequired": "Run preview before applying import.",
+        "previewReady": "Preview generated.",
+        "previewFailed": "Preview failed.",
+        "importCompleted": "Import completed.",
+        "importFailed": "Import apply failed.",
+        "noProtocolsDetected": "No protocol data detected from this payload.",
+        "noWarnings": "No warnings",
+        "noPortConflicts": "No port conflicts"
+      }
+    }
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "language": {
+    "english": "English",
+    "burmese": "Burmese"
+  }
+}

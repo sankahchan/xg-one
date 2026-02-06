@@ -1,0 +1,27 @@
+{
+  "name": "xg-one",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/admin-web",
+    "packages/ui-kit",
+    "packages/api-client"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @xg-one/admin-web",
+    "build:web": "npm run build --workspace @xg-one/admin-web",
+    "test:web": "npm run test --workspace @xg-one/admin-web",
+    "test:e2e": "npm run test:e2e --workspace @xg-one/admin-web",
+    "test:e2e:headed": "npm run test:e2e:headed --workspace @xg-one/admin-web",
+    "install:e2e": "npm exec --workspace @xg-one/admin-web playwright install --with-deps chromium",
+    "perf:seed": "cd apps/control-api && python3 scripts/seed_users.py --count 10000 --reset-prefix",
+    "perf:users-list": "cd apps/control-api && python3 scripts/benchmark_users_list.py --requests 200 --warmup 20 --threshold-ms 300",
+    "release:check": "python3 scripts/release_manager.py check",
+    "release:bump": "python3 scripts/release_manager.py bump",
+    "release:notes": "python3 scripts/release_manager.py notes",
+    "release:prepare": "python3 scripts/release_manager.py prepare",
+    "lint:web": "npm run lint --workspace @xg-one/admin-web",
+    "check:compose": "bash ./scripts/check-compose.sh",
+    "check:license": "./scripts/check-licenses.sh"
+  }
+}
